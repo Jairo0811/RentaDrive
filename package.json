@@ -9,17 +9,17 @@
         "e2e": "playwright test"
     },
     "devDependencies": {
-        "@playwright/test": "^1.65.1",
+        "@playwright/test": "^1.65.2",
         "@tailwindcss/forms": "^0.5.11",
         "@tailwindcss/postcss": "^4.3.5",
-        "chart.js": "^4.6.1",
-        "concurrently": "^10.0.7",
+        "chart.js": "^4.6.2",
+        "concurrently": "^10.1.0",
         "laravel-vite-plugin": "^3.2",
-        "postcss": "^8.5.33",
+        "postcss": "^8.5.34",
         "tailwindcss": "^4.3.3",
-        "vite": "^8.3.8"
+        "vite": "^8.4.1"
     },
     "dependencies": {
-        "@alpinejs/csp": "^3.17.5"
+        "@alpinejs/csp": "^3.17.6"
     }
 }
