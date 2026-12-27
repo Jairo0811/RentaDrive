@@ -18,7 +18,7 @@ jobs:
           extensions: mbstring, dom, xml, zip, intl
           coverage: none
       - name: Update affected packages without scripts or installation
-        run: composer update masterminds/html5 mtdowling/jmespath.php --with-all-dependencies --no-install --no-scripts --no-interaction --no-progress
+        run: composer update masterminds/html5 mtdowling/jmespath.php league/commonmark nesbot/carbon --with-all-dependencies --no-install --no-scripts --no-interaction --no-progress
       - name: Audit resulting lock
         run: composer validate --strict && composer audit --locked --no-interaction
       - name: Output updated lock for maintainer review (temporary)
