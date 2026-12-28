@@ -181,7 +181,7 @@ final class LegacyInspectionEvidenceMigration
     }
 
     /**
-     * @param array{failed: int, errors: list<string>} $stats
+     * @param  array{failed: int, errors: list<string>}  $stats
      */
     private function failure(array &$stats, int $inspectionId, string $reason): void
     {

@@ -4,9 +4,9 @@ use App\Domain\Automation\Services\AutomationDispatcher;
 use App\Models\User;
 use App\Support\Commercial\CompanyLifecycle;
 use App\Support\Operations\HealthReport;
+use App\Support\Operations\LegacyInspectionEvidenceMigration;
 use App\Support\Operations\ProductionReadiness;
 use App\Support\Operations\StagingGuard;
-use App\Support\Operations\LegacyInspectionEvidenceMigration;
 use App\Support\Security\DemoCredentials;
 use App\Support\Security\Mfa\TwoFactorAuthentication;
 use Database\Seeders\StagingFictionalSeeder;
@@ -217,13 +217,12 @@ Artisan::command('rentadrive:staging-seed {--admin-email=admin@staging.rentadriv
     return Command::SUCCESS;
 })->purpose('Carga una empresa y datos ficticios en una base de staging (rechaza RentaDriveDb).');
 
-
 Artisan::command('rentadrive:migrate-legacy-evidence {--apply : Copia y actualiza referencias; por defecto solo simula} {--disk= : Disco privado local o s3}', function (LegacyInspectionEvidenceMigration $migration): int {
     $disk = (string) ($this->option('disk') ?: config('rentadrive.evidence.disk', 'local'));
 
     try {
         $stats = $migration->run((bool) $this->option('apply'), $disk);
-    } catch (\InvalidArgumentException $exception) {
+    } catch (InvalidArgumentException $exception) {
         $this->error($exception->getMessage());
 
         return Command::FAILURE;
