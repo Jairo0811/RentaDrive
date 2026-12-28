@@ -1,7 +1,8 @@
 # RentaDrive — Paquete de candidato a versión 1.0.0-rc.1
 
-> Estado: **candidata RC1 para staging** (no para producción). Commit candidato `94254f9`; etiqueta `v1.0.0-rc.1` autorizada por el responsable el 22/11/2026 y pendiente de crear por el operador:
-> `git tag -a v1.0.0-rc.1 94254f921f47fa5d433710f1f6c1d5292205afab -m "RentaDrive 1.0.0-rc.1 (candidata)" && git push origin v1.0.0-rc.1` (o un pre-release en GitHub apuntando a ese commit).
+> Estado: **RC1 histórica para staging** (no para producción). La etiqueta anotada `v1.0.0-rc.1` **ya existe** y apunta al commit `94254f921f47fa5d433710f1f6c1d5292205afab` (22/11/2026).
+>
+> Desde entonces `main` incorporó los parches de Composer de diciembre (#84) y la capacidad de migrar evidencias antiguas de inspección a almacenamiento privado (#83). Estas mejoras **no forman parte de RC1**. No mover ni reutilizar la etiqueta histórica; evaluar una RC2 después de la verificación operativa.
 
 | Documento | Contenido |
 |---|---|
