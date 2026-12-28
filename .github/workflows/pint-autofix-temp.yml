@@ -1,0 +1,32 @@
+name: Pint formatting (temporary)
+on:
+  pull_request:
+    paths:
+      - app/Support/Operations/LegacyInspectionEvidenceMigration.php
+      - routes/console.php
+      - tests/Feature/LegacyInspectionEvidenceMigrationTest.php
+      - .github/workflows/pint-autofix-temp.yml
+permissions:
+  contents: read
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+          tools: composer:v2
+          extensions: mbstring, dom, xml, zip, intl
+          coverage: none
+      - run: composer install --no-interaction --no-progress --no-scripts
+      - name: Format files
+        run: ./vendor/bin/pint app/Support/Operations/LegacyInspectionEvidenceMigration.php routes/console.php tests/Feature/LegacyInspectionEvidenceMigrationTest.php
+      - name: Emit source for maintainers
+        shell: bash
+        run: |
+          for p in app/Support/Operations/LegacyInspectionEvidenceMigration.php routes/console.php tests/Feature/LegacyInspectionEvidenceMigrationTest.php; do
+            printf '__BEGIN_PINT_FILE__%s\n' "$p"
+            base64 -w0 "$p" | fold -w120
+            printf '\n__END_PINT_FILE__%s\n' "$p"
+          done
