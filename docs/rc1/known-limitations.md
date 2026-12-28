@@ -8,6 +8,7 @@
 - **MFA**: restablecimiento web solo por SuperAdmin para administradores de empresa (auditado); cuentas de plataforma por consola (`rentadrive:mfa-reset`); sin WebAuthn.
 - **Pruebas**: solo Chromium en Playwright; sin iOS/Android reales, sin lectores de pantalla, sin zoom real.
 - **Rendimiento**: medido con ~250 filas por entidad en CI, no con carga concurrente ni volumen de producción.
+- **Fotografías legacy de inspecciones**: existe el comando seguro de migración en `main` (PR #83); **no se ha ejecutado sobre datos reales**. Los archivos públicos históricos siguen expuestos hasta que el operador verifique el traslado y retire sus copias públicas.
 - **Restauración** ensayada en runner descartable; falta el ensayo en el staging real.
 - **Dependencias diferidas por decisión**: PHPUnit 13 (#55) y Node 26 (#52) no se actualizan solo por novedad.
 - **PHP**: la imagen exige PHP ≥ 8.4.27; el entorno local de desarrollo puede diferir.

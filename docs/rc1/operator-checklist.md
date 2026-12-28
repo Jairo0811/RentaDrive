@@ -10,4 +10,6 @@
 - [ ] Validación manual: zoom 200/400 %, iOS/Android, VoiceOver/TalkBack/NVDA, Safari y Firefox.
 - [ ] Decidir la regla de visibilidad por sucursal.
 - [ ] Decidir sobre la PR #46 del tráiler (voz real, términos de uso de clips).
-- [x] Etiqueta `v1.0.0-rc.1` autorizada (22/11/2026). - [ ] Crearla en `94254f9` (ver `docs/rc1/README.md`).
+- [x] Etiqueta anotada `v1.0.0-rc.1` creada en `94254f9` el 22/11/2026; no modificarla.
+- [ ] Evaluar RC2 sobre `main` tras concluir QA y staging real; no etiquetar automáticamente.
+- [ ] Ejecutar en staging el inventario y, con respaldo verificable, la migración privada de fotos legacy (`docs/legacy-evidence-migration.md`); verificar hashes, rutas autenticadas y retiro **manual** de las copias públicas.

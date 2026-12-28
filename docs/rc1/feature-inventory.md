@@ -15,6 +15,7 @@ Clasificación: **A** completo y probado automáticamente · **B** completo, pen
 | Contratos y acuse interno | A | Huella versionada con instantánea, detección de cambios posteriores. **No es firma digital certificada** |
 | Historial de versiones del contrato y descarga PDF | A | Versiones inmutables (apertura/cierre) con huella y diferencias; PDF con evidencia de integridad; solo `manage contracts`, aislado por empresa |
 | Inspecciones (con fotos) | A | Descarga autorizada por empresa |
+| Migración de evidencias legacy públicas | A (código y pruebas) / B (operación) | Comando `rentadrive:migrate-legacy-evidence` y pruebas PR #83; migración de datos y retiro de las copias públicas pendientes del operador. |
 | Mantenimientos | A | CRUD y estados |
 | Facturación interna | A | Facturas internas, saldo, borrador fiscal separado |
 | Pagos manuales | A | Registro, anulación con motivo y auditoría. **Sin cobro real ni datos de tarjeta** |
